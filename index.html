@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditi Gupta | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body data-theme="light">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">Aditi.</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-switch-wrapper">
+                <span class="theme-label" style="display:none;">Toggle theme</span>
+                <label class="theme-switch" for="checkbox" title="Toggle theme">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round">
+                        <i class="fas fa-sun"></i>
+                        <i class="fas fa-moon"></i>
+                    </div>
+                </label>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero section">
+        <div class="hero-content" style="display: flex; align-items: center; justify-content: space-between; gap: 4rem; width: 100%; flex-wrap: wrap;">
+            <div class="hero-text fade-in-up">
+                <p class="greeting"><i class="fas fa-briefcase" style="margin-right: 8px;"></i>Available for Internships
+                </p>
+                <h1>Hi, I'm Aditi Gupta</h1>
+                <h2 class="typing-text"
+                    style="font-size: 1.5rem; font-weight: 500; margin-bottom: 1rem; color: var(--text-color);">CSE (AI
+                    & Data Science) @ Ramdeobaba University</h2>
+                <p class="bio">
+                    I'm a 2nd-year Computer Science student specialising in AI & Data Science. I love building
+                    intelligent systems, analysing data to uncover insights, and crafting solutions that make an impact.
+                    When I'm not coding, I'm probably hitting the archery range.
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/aditigupta217" target="_blank" class="social-icon"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/aditi-gupta-aaa940321/" target="_blank" class="social-icon"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:aditiguptag217@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-up delay-1">
+                <div class="image-wrapper">
+                    <img src="./profile.jpg" alt="Aditi Gupta" id="profile-img">
+                    <div class="blob"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section" style="padding-top: 2rem;">
+        <div class="section-title fade-in-up">
+            <h2>About Me</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="about-content fade-in-up delay-1"
+            style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+            <div class="about-text" style="flex: 2; min-width: 300px;">
+                <p style="line-height: 1.8; margin-bottom: 1rem;">I am a passionate 2nd-year B.Tech CSE student with a
+                    specialisation in Artificial Intelligence & Data Science at Ramdeobaba University, Nagpur. I enjoy
+                    working on data-driven projects — from recommendation systems to IoT-integrated platforms — and love
+                    turning raw data into meaningful stories.</p>
+                <p style="line-height: 1.8;">Beyond academics, I have represented my university at the national level in
+                    archery and actively contribute to the Data Science Association on campus.</p>
+            </div>
+            <div class="about-details"
+                style="flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1.2rem; background: var(--card-bg); padding: 2rem; border-radius: 10px; box-shadow: var(--shadow);">
+                <div style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-graduation-cap"
+                        style="color: var(--primary-color); font-size: 1.2rem;"></i> <span style="font-weight: 500;">2nd
+                        Year · CGPA 8.22</span></div>
+                <div style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-laptop-code"
+                        style="color: var(--primary-color); font-size: 1.2rem;"></i> <span style="font-weight: 500;">AI
+                        & Data Science</span></div>
+                <div style="display: flex; align-items: center; gap: 1rem;"><i class="fas fa-map-marker-alt"
+                        style="color: var(--primary-color); font-size: 1.2rem;"></i> <span
+                        style="font-weight: 500;">Nagpur, India</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="section-title fade-in-up">
+            <h2>Skills & Technologies</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="skills-container fade-in-up delay-1">
+            <div class="skill-category">
+                <h3>Languages</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">Java</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Web & Database</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">MySQL</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Data & Analytics</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">NumPy</span>
+                    <span class="skill-tag">Pandas</span>
+                    <span class="skill-tag">Matplotlib</span>
+                    <span class="skill-tag">Seaborn</span>
+                    <span class="skill-tag">Tableau</span>
+                    <span class="skill-tag">Excel</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Jupyter Notebook</span>
+                    <span class="skill-tag">Figma</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Machine Learning</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Machine Learning</span>
+                    <span class="skill-tag">Scikit-learn</span>
+                    <span class="skill-tag">Recommendation Systems</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Relevant Coursework</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Data Structures & Algorithms</span>
+                    <span class="skill-tag">Object Oriented Programming</span>
+                    <span class="skill-tag">DBMS</span>
+                    <span class="skill-tag">Operating Systems</span>
+                    <span class="skill-tag">Computer Networks</span>
+                    <span class="skill-tag">Theory of Computation</span>
+                    <span class="skill-tag">Data Science Programming</span>
+                    <span class="skill-tag">Design Analysis of Algorithms</span>
+                    <span class="skill-tag">Artificial Intelligence</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="section-title fade-in-up">
+            <h2>Featured Projects</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card fade-in-up delay-1">
+                <div class="project-content">
+                    <div
+                        style="font-size: 0.8rem; color: var(--primary-color); margin-bottom: 0.5rem; font-weight: 600; letter-spacing: 1px;">
+                        ML · RECOMMENDATION</div>
+                    <h3 style="margin-bottom: 1rem;">Book Recommendation System</h3>
+                    <p style="margin-bottom: 1.5rem;">Developed a recommendation engine that suggests books based on
+                        user preferences using similarity-based collaborative filtering algorithms.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Similarity Algorithms</span>
+                    </div>
+                    <div class="project-links" style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                        <a href="https://book-recommender-system-project-1-xprg.onrender.com/" target="_blank" style="color: var(--text-color); text-decoration: none; font-weight: 500;"><i
+                                class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="https://github.com/aditigupta217/Book-Recommender-System-project" target="_blank" style="color: var(--text-color); text-decoration: none; font-weight: 500;"><i
+                                class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in-up delay-2">
+                <div class="project-content">
+                    <div
+                        style="font-size: 0.8rem; color: var(--primary-color); margin-bottom: 0.5rem; font-weight: 600; letter-spacing: 1px;">
+                        DP · TRAVEL · BUDGET</div>
+                    <h3 style="margin-bottom: 1rem;">Smart Tourism Budget Planner</h3>
+                    <p style="margin-bottom: 1.5rem;">An intelligent travel planning tool that uses the 0/1 Knapsack
+                        dynamic programming algorithm to help users discover the best tourist experiences within their
+                        budget.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Dynamic Programming</span>
+                        <span>Knapsack Algorithm</span>
+                    </div>
+                    <div class="project-links" style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                        <a href="https://github.com/aditigupta217/Smart_Tourism_Project_DAA" target="_blank" style="color: var(--text-color); text-decoration: none; font-weight: 500;"><i
+                                class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in-up delay-3">
+                <div class="project-content">
+                    <div
+                        style="font-size: 0.8rem; color: var(--primary-color); margin-bottom: 0.5rem; font-weight: 600; letter-spacing: 1px;">
+                        Patent GemIOT · AI · FULL-STACK</div>
+                    <h3 style="margin-bottom: 1rem;">Hybrid IoT-Based Attendance System</h3>
+                    <p style="margin-bottom: 1.5rem;">Built a hybrid IoT attendance platform integrating biometric
+                        authentication with a full-stack web app, real-time sync, analytics dashboards, and AI insights.
+                        Recognised as "Patent Gem" and showcased at Advantage Vidarbha 2026.</p>
+                    <div class="project-tags">
+                        <span>IoT</span>
+                        <span>Biometric</span>
+                        <span>Full-Stack</span>
+                        <span>AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="section-title fade-in-up">
+            <h2>Education</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item fade-in-up delay-1">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 style="margin-bottom: 0.5rem;">B.Tech — Computer Science & Engineering<br><span
+                            style="font-size: 1rem; font-weight: 400; opacity: 0.8;">(Artificial Intelligence & Data
+                            Science)</span></h3>
+                    <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Ramdeobaba University, Nagpur</h4>
+                    <p class="timeline-date" style="font-weight: 500;">2024 – 2028 | CGPA: 8.22 | 2nd Year · Ongoing</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in-up delay-2">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 style="margin-bottom: 0.5rem;">Class XII</h3>
+                    <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Santaji Mahavidyalaya</h4>
+                    <p class="timeline-date" style="font-weight: 500;">2024 | 80.83%</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in-up delay-3">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 style="margin-bottom: 0.5rem;">Class X</h3>
+                    <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">Mount Carmel School</h4>
+                    <p class="timeline-date" style="font-weight: 500;">2022 | 90%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+        <div class="section-title fade-in-up">
+            <h2>Achievements</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="achievements-container fade-in-up delay-1">
+            <div class="achievement-item">
+                <i class="fas fa-gem achievement-icon"></i>
+                <div class="achievement-text">
+                    <h4>Patent Gem · Advantage Vidarbha 2026</h4>
+                    <p>Recognised as "Patent Gem" in Patent Industry Connect. Showcased the IoT Attendance System to
+                        600+ visitors and received 5+ business enquiries.</p>
+                </div>
+            </div>
+            <div class="achievement-item">
+                <i class="fas fa-laptop-code achievement-icon"></i>
+                <div class="achievement-text">
+                    <h4>Smart India Hackathon Participant</h4>
+                    <p>Collaborated in a team to ideate and build solutions for real-world national-level technical
+                        problems at SIH.</p>
+                </div>
+            </div>
+            <div class="achievement-item">
+                <i class="fas fa-bullseye achievement-icon"></i>
+                <div class="achievement-text">
+                    <h4>State-Level Archery Medalist</h4>
+                    <p>Excellence Beyond Academics — state-level medalist in Archery and represented Ramdeobaba
+                        University at the national level in All-India University Archery.</p>
+                </div>
+            </div>
+            <div class="achievement-item">
+                <i class="fas fa-users achievement-icon"></i>
+                <div class="achievement-text">
+                    <h4>Data Science Association Member</h4>
+                    <p>Actively participated in community activities, workshops, and technical discussions within the
+                        university's Data Science Association.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Open Source Section -->
+    <section id="contact" class="contact section"
+        style="background: var(--card-bg); margin-top: 4rem; padding: 4rem 10%;">
+        <div style="display: flex; gap: 4rem; flex-wrap: wrap; justify-content: space-between;">
+            <div class="open-source fade-in-up" style="flex: 1; min-width: 300px;">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Open for Open Source</h2>
+                <div style="width: 50px; height: 3px; background: var(--primary-color); margin-bottom: 1.5rem;"></div>
+                <p style="margin-bottom: 2rem; line-height: 1.8;">I actively contribute to open source projects and love
+                    collaborating with the global developer community. If you have an interesting project or need a
+                    collaborator, I'd love to be involved.</p>
+                <a href="https://github.com/aditigupta217" target="_blank"
+                    style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; background: var(--primary-color); color: white; border-radius: 5px; text-decoration: none; font-weight: 500; transition: transform 0.3s ease;"><i
+                        class="fab fa-github"></i> View GitHub</a>
+            </div>
+
+            <div class="lets-connect fade-in-up delay-1" style="flex: 1; min-width: 300px;">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Let's Connect</h2>
+                <div style="width: 50px; height: 3px; background: var(--primary-color); margin-bottom: 1.5rem;"></div>
+                <p style="margin-bottom: 2rem; line-height: 1.8;">Open to internships, collaborations, and coffee chats.
+                    I'm always excited to work on interesting problems.</p>
+                <div style="display: flex; flex-direction: column; gap: 1.2rem;">
+                    <a href="https://github.com/aditigupta217" target="_blank"
+                        style="color: var(--text-color); text-decoration: none; display: flex; align-items: center; gap: 1rem; font-weight: 500; font-size: 1.1rem; transition: color 0.3s ease;"><i
+                            class="fab fa-github" style="font-size: 1.5rem; color: var(--primary-color);"></i>
+                        GitHub</a>
+                    <a href="https://www.linkedin.com/in/aditi-gupta-aaa940321/" target="_blank"
+                        style="color: var(--text-color); text-decoration: none; display: flex; align-items: center; gap: 1rem; font-weight: 500; font-size: 1.1rem; transition: color 0.3s ease;"><i
+                            class="fab fa-linkedin" style="font-size: 1.5rem; color: var(--primary-color);"></i>
+                        LinkedIn</a>
+                    <a href="mailto:aditiguptag217@gmail.com"
+                        style="color: var(--text-color); text-decoration: none; display: flex; align-items: center; gap: 1rem; font-weight: 500; font-size: 1.1rem; transition: color 0.3s ease;"><i
+                            class="fas fa-envelope" style="font-size: 1.5rem; color: var(--primary-color);"></i>
+                        aditiguptag217@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        style="text-align: center; padding: 2rem; border-top: 1px solid var(--border-color); background: var(--bg-color);">
+        <p>Built by Aditi Gupta · 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
